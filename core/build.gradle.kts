@@ -303,7 +303,7 @@ hangarPublish {
     if (envApiKey != null && beta) {
         publications.register("plugin") {
             apiKey.set(envApiKey)
-            version.set(rootProject.ext.get("calculatedVersion") as String)
+            version.set(rootProject.version.toString())
             channel.set("Beta")
             id.set("SirBlobman/BlueSlimeCore")
 
