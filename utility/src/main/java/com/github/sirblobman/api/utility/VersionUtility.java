@@ -198,6 +198,7 @@ public final class VersionUtility {
             case "26.2":
             case "26.3":
             case "26.4":
+            case "26.4.1":
                 return "26_1_R1";
 
             default:

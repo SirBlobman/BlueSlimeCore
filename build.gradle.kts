@@ -39,7 +39,9 @@ tasks.named("jar") {
 }
 
 allprojects {
-    apply(plugin = "java")
+    apply {
+        plugin("java")
+    }
 
     java {
         sourceCompatibility = JavaVersion.VERSION_1_8
